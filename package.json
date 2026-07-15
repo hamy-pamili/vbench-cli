@@ -1,0 +1,19 @@
+{
+  "name": "vbench-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cosine scoring benchmark for small JSON and JSONL vector sets.",
+  "author": "hamy-pamili",
+  "license": "MIT",
+  "bin": {
+    "vbench": "./src/vbench.ts"
+  },
+  "scripts": {
+    "start": "node --experimental-strip-types src/vbench.ts",
+    "test": "node --test --experimental-strip-types tests/"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
